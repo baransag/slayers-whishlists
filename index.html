@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slayers Whishlist — Premium Resin & Nail Art</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== PAGE LOADER ===== -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-sparkle">✦</span>
+        <span class="loader-brand">Slayers Whishlist</span>
+        <span class="loader-sparkle">✦</span>
+      </div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <div class="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <path d="M14 2L16.5 9H24L18 13.5L20.5 21L14 16.5L7.5 21L10 13.5L4 9H11.5L14 2Z" fill="url(#starGrad)"/>
+            <circle cx="22" cy="6" r="2" fill="#F9A8D4" opacity="0.8"/>
+            <circle cx="6" cy="22" r="1.5" fill="#9333EA" opacity="0.6"/>
+            <defs>
+              <linearGradient id="starGrad" x1="4" y1="2" x2="24" y2="21">
+                <stop offset="0%" stop-color="#F9A8D4"/>
+                <stop offset="100%" stop-color="#9333EA"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-main">Slayers</span>
+          <span class="logo-sub">Whishlist</span>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#" class="nav-link active">Home</a></li>
+        <li><a href="#shop" class="nav-link">Shop</a></li>
+        <li><a href="#collections" class="nav-link">Collections</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="nav-icon-btn" id="wishlistNavBtn" title="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+          <span class="nav-badge" id="wishlistBadge">0</span>
+        </button>
+        <button class="nav-icon-btn" id="cartNavBtn" title="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="nav-badge" id="cartBadge">0</span>
+        </button>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-video-fallback"></div>
+      <div class="hero-overlay"></div>
+    </div>
+    <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">✦ &nbsp; Curated for Creative Souls &nbsp; ✦</p>
+      <h1 class="hero-title reveal-up" style="animation-delay:0.15s">
+        <span class="hero-title-line">Craft Your</span>
+        <span class="hero-title-line italic-accent">Own Beauty</span>
+      </h1>
+      <p class="hero-sub reveal-up" style="animation-delay:0.3s">
+        Premium Resin &amp; Nail Art Materials<br />for the artist within you
+      </p>
+      <div class="hero-ctas reveal-up" style="animation-delay:0.45s">
+        <a href="#shop" class="btn-primary">
+          <span>Shop Now</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#collections" class="btn-ghost">View Collections</a>
+      </div>
+      <div class="hero-stats reveal-up" style="animation-delay:0.6s">
+        <div class="hero-stat"><span class="stat-num">2K+</span><span class="stat-label">Happy Artists</span></div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat"><span class="stat-num">150+</span><span class="stat-label">Products</span></div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat"><span class="stat-num">4.9★</span><span class="stat-label">Avg Rating</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE STRIP ===== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>✦ Premium Resin Art</span><span>✦ Nail Art Essentials</span>
+      <span>✦ Artist Quality</span><span>✦ Free Shipping over PKR 2000</span>
+      <span>✦ New Arrivals Weekly</span><span>✦ Handpicked for You</span>
+      <span>✦ Premium Resin Art</span><span>✦ Nail Art Essentials</span>
+      <span>✦ Artist Quality</span><span>✦ Free Shipping over PKR 2000</span>
+      <span>✦ New Arrivals Weekly</span><span>✦ Handpicked for You</span>
+    </div>
+  </div>
+
+  <!-- ===== CATEGORIES ===== -->
+  <section class="categories-section" id="collections">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Shop by Category</p>
+        <h2 class="section-title">Curated Collections</h2>
+        <p class="section-desc">Every product handpicked by Iqra for quality, beauty, and artistic excellence.</p>
+      </div>
+      <div class="categories-grid">
+        <div class="cat-card cat-resin scroll-reveal">
+          <div class="cat-bg"></div>
+          <div class="cat-content">
+            <div class="cat-icon">🔮</div>
+            <h3>Resin Art</h3>
+            <p>Molds, Pigments, Inks & More</p>
+            <a href="#shop" class="cat-link">Explore →</a>
+          </div>
+        </div>
+        <div class="cat-card cat-nails scroll-reveal" style="animation-delay:0.1s">
+          <div class="cat-bg"></div>
+          <div class="cat-content">
+            <div class="cat-icon">💅</div>
+            <h3>Nail Art</h3>
+            <p>Polish, Extensions & Tools</p>
+            <a href="#shop" class="cat-link">Explore →</a>
+          </div>
+        </div>
+        <div class="cat-card cat-kits scroll-reveal" style="animation-delay:0.2s">
+          <div class="cat-bg"></div>
+          <div class="cat-content">
+            <div class="cat-icon">✨</div>
+            <h3>Starter Kits</h3>
+            <p>Everything to Begin Creating</p>
+            <a href="#shop" class="cat-link">Explore →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SHOP SECTION ===== -->
+  <section class="shop-section" id="shop">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Products</p>
+        <h2 class="section-title">The Full Collection</h2>
+      </div>
+
+      <div class="shop-layout">
+        <!-- Filters Sidebar -->
+        <aside class="filters-sidebar" id="filtersSidebar">
+          <div class="filter-group">
+            <h4 class="filter-title">Category</h4>
+            <label class="filter-option"><input type="checkbox" checked /> All Products</label>
+            <label class="filter-option"><input type="checkbox" /> Resin Art</label>
+            <label class="filter-option"><input type="checkbox" /> Nail Art</label>
+            <label class="filter-option"><input type="checkbox" /> Starter Kits</label>
+          </div>
+          <div class="filter-group">
+            <h4 class="filter-title">Price Range</h4>
+            <div class="price-range">
+              <input type="range" min="0" max="5000" value="5000" class="range-slider" id="priceRange" />
+              <div class="price-labels"><span>PKR 0</span><span id="priceVal">PKR 5000</span></div>
+            </div>
+          </div>
+          <div class="filter-group">
+            <h4 class="filter-title">Sort By</h4>
+            <label class="filter-option"><input type="radio" name="sort" checked /> Trending</label>
+            <label class="filter-option"><input type="radio" name="sort" /> New Arrivals</label>
+            <label class="filter-option"><input type="radio" name="sort" /> Price: Low–High</label>
+            <label class="filter-option"><input type="radio" name="sort" /> Best Rated</label>
+          </div>
+          <div class="filter-tags">
+            <span class="filter-tag active">All</span>
+            <span class="filter-tag">New</span>
+            <span class="filter-tag">Sale</span>
+            <span class="filter-tag">Trending</span>
+          </div>
+        </aside>
+
+        <!-- Products Grid -->
+        <div class="products-area">
+          <div class="products-toolbar">
+            <span class="products-count">Showing <strong>9</strong> products</span>
+            <button class="filter-toggle" id="filterToggle">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+              Filters
+            </button>
+          </div>
+          <div class="products-grid" id="productsGrid">
+            <!-- Products injected by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY SECTION ===== -->
+  <section class="gallery-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Aesthetic Gallery</p>
+        <h2 class="section-title">Art in Every Drop</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gi-large scroll-reveal"><div class="gallery-inner" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80')"></div><div class="gallery-overlay"><span>Resin Magic</span></div></div>
+        <div class="gallery-item scroll-reveal" style="animation-delay:0.1s"><div class="gallery-inner" style="background-image:url('https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80')"></div><div class="gallery-overlay"><span>Nail Dreams</span></div></div>
+        <div class="gallery-item scroll-reveal" style="animation-delay:0.15s"><div class="gallery-inner" style="background-image:url('https://images.unsplash.com/photo-1515688594390-b649af70d282?w=400&q=80')"></div><div class="gallery-overlay"><span>Color Play</span></div></div>
+        <div class="gallery-item scroll-reveal" style="animation-delay:0.2s"><div class="gallery-inner" style="background-image:url('https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80')"></div><div class="gallery-overlay"><span>Pure Art</span></div></div>
+        <div class="gallery-item gi-tall scroll-reveal" style="animation-delay:0.25s"><div class="gallery-inner" style="background-image:url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&q=80')"></div><div class="gallery-overlay"><span>Beauty Craft</span></div></div>
+        <div class="gallery-item scroll-reveal" style="animation-delay:0.3s"><div class="gallery-inner" style="background-image:url('https://images.unsplash.com/photo-1502781252888-9143ba7f074e?w=400&q=80')"></div><div class="gallery-overlay"><span>Jewel Tones</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT FOUNDER ===== -->
+  <section class="founder-section" id="about">
+    <div class="founder-bg-glow"></div>
+    <div class="container">
+      <div class="founder-layout">
+        <div class="founder-image-wrap scroll-reveal">
+          <div class="founder-image-frame">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=500&q=80" alt="Iqra Shakeel - Founder" class="founder-img" />
+            <div class="founder-badge">✦ Founder</div>
+          </div>
+        </div>
+        <div class="founder-text scroll-reveal" style="animation-delay:0.2s">
+          <p class="section-eyebrow">The Vision Behind the Brand</p>
+          <h2 class="section-title">Meet the Founder</h2>
+          <h3 class="founder-name">Iqra Shakeel</h3>
+          <p class="founder-bio">
+            Iqra Shakeel is a passionate artist and entrepreneur who founded <em>Slayers Whishlist</em> with a vision to inspire creativity across Pakistan and beyond. Driven by her love for resin art and nail aesthetics, she built this brand from the ground up — curating only the finest materials that meet professional standards.
+          </p>
+          <p class="founder-bio">
+            Her mission is simple yet powerful: to empower every artist — beginner or pro — to create beauty with confidence. Every product in this store has been personally tested and approved by Iqra herself.
+          </p>
+          <div class="founder-socials">
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">TikTok</a>
+            <a href="#" class="social-link">Pinterest</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Customer Love</p>
+        <h2 class="section-title">What They're Saying</h2>
+      </div>
+      <div class="testimonials-carousel">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Absolutely obsessed with the epoxy resin kit! The clarity is unreal and the molds are perfectly smooth. Iqra really knows quality."</p>
+            <div class="testi-author"><img src="https://i.pravatar.cc/40?img=1" alt=""/><span><strong>Sana Malik</strong> · Lahore</span></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"The gel polish collection is chef's kiss. Long lasting, pigmented, and the packaging is so aesthetic. 10/10 would recommend to every nail girlie!"</p>
+            <div class="testi-author"><img src="https://i.pravatar.cc/40?img=5" alt=""/><span><strong>Areeba Noor</strong> · Karachi</span></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"Fast delivery, gorgeous products, and the alcohol inks are the most vibrant I've used. This is my go-to shop for all resin supplies now!"</p>
+            <div class="testi-author"><img src="https://i.pravatar.cc/40?img=9" alt=""/><span><strong>Fatima Zara</strong> · Islamabad</span></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"I ordered the starter kit and it had everything! Perfect for beginners. The quality blew me away. Slayers Whishlist is on another level 🩷"</p>
+            <div class="testi-author"><img src="https://i.pravatar.cc/40?img=16" alt=""/><span><strong>Hira Baig</strong> · Faisalabad</span></div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"The nail extension kit is professional grade. I've tried many brands but nothing compares to the quality here. Love Iqra's taste and curation!"</p>
+            <div class="testi-author"><img src="https://i.pravatar.cc/40?img=20" alt=""/><span><strong>Mehwish Rana</strong> · Multan</span></div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="prevBtn">←</button>
+          <div class="carousel-dots" id="carouselDots"></div>
+          <button class="carousel-btn" id="nextBtn">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="newsletter-section">
+    <div class="newsletter-glow"></div>
+    <div class="container">
+      <div class="newsletter-inner scroll-reveal">
+        <div class="newsletter-icon">✦</div>
+        <h2>Join the Creative Circle</h2>
+        <p>Get early access to new arrivals, exclusive offers, and artistry tips from Iqra herself.</p>
+        <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+          <input type="email" placeholder="Enter your email address..." class="newsletter-input" />
+          <button type="submit" class="btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Get in Touch</p>
+        <h2 class="section-title">We'd Love to Hear from You</h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-form-wrap scroll-reveal">
+          <form class="contact-form" onsubmit="handleContact(event)">
+            <div class="form-row">
+              <div class="form-group"><label>Full Name</label><input type="text" placeholder="Your beautiful name" /></div>
+              <div class="form-group"><label>Email</label><input type="email" placeholder="your@email.com" /></div>
+            </div>
+            <div class="form-group"><label>Subject</label><input type="text" placeholder="How can we help?" /></div>
+            <div class="form-group"><label>Message</label><textarea rows="5" placeholder="Tell us everything..."></textarea></div>
+            <button type="submit" class="btn-primary full-width">Send Message ✦</button>
+          </form>
+        </div>
+        <div class="contact-info scroll-reveal" style="animation-delay:0.2s">
+          <div class="contact-info-card">
+            <h3>Let's Connect</h3>
+            <div class="contact-detail"><span class="ci-icon">📍</span><span>Faisalabad, Punjab, Pakistan</span></div>
+            <div class="contact-detail"><span class="ci-icon">📧</span><span>hello@slayerswhishlist.pk</span></div>
+            <div class="contact-detail"><span class="ci-icon">📱</span><span>+92 300 0000000</span></div>
+            <div class="contact-socials">
+              <a href="#" class="csocial">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </a>
+              <a href="#" class="csocial">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.01a8.16 8.16 0 004.77 1.52V7.08a4.85 4.85 0 01-1-.39z"/></svg>
+              </a>
+              <a href="#" class="csocial">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo footer-logo">
+            <div class="logo-icon">
+              <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+                <path d="M14 2L16.5 9H24L18 13.5L20.5 21L14 16.5L7.5 21L10 13.5L4 9H11.5L14 2Z" fill="url(#starGrad2)"/>
+                <defs><linearGradient id="starGrad2" x1="4" y1="2" x2="24" y2="21"><stop offset="0%" stop-color="#F9A8D4"/><stop offset="100%" stop-color="#9333EA"/></linearGradient></defs>
+              </svg>
+            </div>
+            <div class="logo-text"><span class="logo-main">Slayers</span><span class="logo-sub">Whishlist</span></div>
+          </a>
+          <p class="footer-tagline">Premium art supplies for the creative soul. Founded with love by Iqra Shakeel.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Shop</h5>
+          <a href="#">Resin Art</a><a href="#">Nail Art</a><a href="#">Starter Kits</a><a href="#">New Arrivals</a>
+        </div>
+        <div class="footer-col">
+          <h5>Help</h5>
+          <a href="#">Shipping Policy</a><a href="#">Returns</a><a href="#">Track Order</a><a href="#">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h5>Brand</h5>
+          <a href="#">About Us</a><a href="#">Contact</a><a href="#">Instagram</a><a href="#">TikTok</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Slayers Whishlist. All rights reserved. Crafted with ✦ by Iqra Shakeel.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== CART DRAWER ===== -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Your Cart ✦</h3>
+      <button class="cart-close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <div class="cart-empty-icon">🛒</div>
+        <p>Your cart is beautifully empty</p>
+        <a href="#shop" class="btn-primary" style="margin-top:1rem; display:inline-flex;" onclick="closeCart()">Start Shopping</a>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">PKR 0</span>
+      </div>
+      <button class="btn-primary full-width" onclick="handleCheckout()">Checkout →</button>
+    </div>
+  </div>
+
+  <!-- ===== QUICK VIEW MODAL ===== -->
+  <div class="modal-overlay" id="quickViewOverlay"></div>
+  <div class="quick-view-modal" id="quickViewModal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="qv-layout">
+      <div class="qv-gallery">
+        <img src="" alt="" class="qv-main-img" id="qvImg" />
+      </div>
+      <div class="qv-info">
+        <p class="qv-category" id="qvCat"></p>
+        <h2 class="qv-title" id="qvTitle"></h2>
+        <div class="qv-stars" id="qvStars"></div>
+        <p class="qv-price" id="qvPrice"></p>
+        <p class="qv-desc" id="qvDesc"></p>
+        <div class="qv-actions">
+          <button class="btn-primary" id="qvAddCart">Add to Cart</button>
+          <button class="btn-ghost" id="qvWishlist">♡ Wishlist</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" title="Back to top">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
